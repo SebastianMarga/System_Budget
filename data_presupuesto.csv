@@ -1,0 +1,166 @@
+fecha,semana,concepto,monto,categoria
+2026-03-25,1,Sueldo restante,700.0,Sueldo
+2026-03-25,1,Azucar y arroz,-6.4,Comida
+2026-03-25,1,chuleta y uva,-5.9,Comida
+2026-03-25,1,Postre,-7.5,Otros
+2026-03-25,1,"Huevo, limon y hot dog",-9.64,Comida
+2026-03-26,1,Pastilla,-1.0,Salud
+2026-03-26,1,Alimento,-6.4,Comida
+2026-03-26,1,Chip,-5.0,Otros
+2026-03-26,1,Cena,-35.91,Otros
+2026-03-28,1,Gusto,-15.0,Comida
+2026-03-28,1,Pasaje,-7.1,Transporte
+2026-03-28,1,Reincorporacion,45.0,Otros
+2026-03-28,1,Agua,-1.75,Otros
+2026-03-28,1,Comida,-7.8,Comida
+2026-03-29,1,Alimento,-5.0,Comida
+2026-03-30,1,Ingreso Restante,722.49,Sueldo
+2026-03-30,1,Pasaje,-5.0,Transporte
+2026-03-30,1,Almuerzo,-12.0,Comida
+2026-03-30,1,Ocio,-10.5,Comida
+2026-04-01,2,Pan,-1.5,Comida
+2026-04-01,2,Pan y Quequito,-2.0,Comida
+2026-04-01,2,Atun y Jamonada,-4.4,Comida
+2026-04-02,2,Liquidacion,316.49,Sueldo
+2026-04-02,2,Passaje a Huaral,-6.0,Transporte
+2026-04-02,2,Cena-chaufa,-16.0,Comida
+2026-04-02,2,Propina,100.0,Regalo
+2026-04-02,2,Helado,-1.5,Comida
+2026-04-03,2,Pasaje,-2.0,Transporte
+2026-04-03,2,Corte,-15.0,Vivienda
+2026-04-03,2,Futbol,-4.0,Ocio
+2026-04-03,2,Cena,-19.0,Comida
+2026-04-03,2,Gaseosa,-3.6,Comida
+2026-04-03,2,Vuelta,-4.0,Transporte
+2026-04-04,2,Faltaba,-1.0,Ocio
+2026-04-04,2,Pasaje,-10.0,Transporte
+2026-04-04,2,Entel,-46.3,Otros
+2026-04-04,2,Cena,-15.0,Comida
+2026-04-04,2,Huevo y Limon,-6.12,Comida
+2026-04-05,2,Impresion y Folder,-2.3,Otros
+2026-04-06,2,Pasaje ,-4.5,Transporte
+2026-04-06,2,Dollar city,-17.0,Vivienda
+2026-04-06,2,almuerzo,-14.0,Comida
+2026-04-07,2,Almuerzo,-12.0,Comida
+2026-04-07,2,pasaje,-3.5,Transporte
+2026-04-07,2,Compras,-18.62,Comida
+2026-04-08,3,Pasaje,-3.5,Transporte
+2026-04-08,3,Jugo,-3.0,Comida
+2026-04-08,3,recarga ,-4.5,Vivienda
+2026-04-09,3,Transporte ,-4.0,Transporte
+2026-04-10,3,cena,-20.0,Comida
+2026-04-10,3,dulce,-6.9,Comida
+2026-04-11,3,Pasaje,-9.5,Transporte
+2026-04-11,3,cena,-19.0,Comida
+2026-04-11,3,transporte,-27.0,Transporte
+2026-04-13,3,Transporte,-3.5,Transporte
+2026-04-13,3,Compra en plaza vea,-14.0,Vivienda
+2026-04-13,3,Gaseosa,-3.5,Comida
+2026-04-13,3,Futbol,-4.0,Ocio
+2026-04-13,3,Play,-1.0,Transporte
+2026-04-13,3,Viaje a Lima,-6.0,Transporte
+2026-04-13,3,Pasaje de mama,30.0,Regalo
+2026-04-14,3,Moto,-3.0,Transporte
+2026-04-14,3,Transporte,-3.5,Transporte
+2026-04-14,3,Golosina,-6.3,Comida
+2026-04-14,3,Pasaje,10.0,Regalo
+2026-04-15,4,Postre,-3.0,Comida
+2026-04-15,4,Articulos de la semana,-9.96,Vivienda
+2026-04-15,4,Transporte,-5.0,Transporte
+2026-04-15,4,Almuerzo,-12.8,Comida
+2026-04-16,4,Pasaje,-3.5,Transporte
+2026-04-16,4,Almuerzo,-11.0,Comida
+2026-04-16,4,Galleta,-4.0,Comida
+2026-04-17,4,Pasaje,-4.0,Transporte
+2026-04-17,4,cena,-3.5,Comida
+2026-04-17,4,Almuerzo,-11.0,Comida
+2026-04-18,4,Almuerzo,-11.0,Comida
+2026-04-18,4,Cena,-22.4,Comida
+2026-04-18,4,Pasaje,-3.0,Transporte
+2026-04-18,4,Pasaje de Mama,30.0,Regalo
+2026-04-20,4,almuerzo,-11.0,Comida
+2026-04-21,4,Impresiones,-1.2,Otros
+2026-04-21,4,Almuerzo,-16.5,Comida
+2026-04-21,4,cena y desayuno,-4.8,Comida
+2026-04-22,5,Pasaje,-3.0,Transporte
+2026-04-22,5,Semana,-17.4,Comida
+2026-04-22,5,almuerzo,-11.0,Comida
+2026-04-22,5,Yogurt,-6.3,Comida
+2026-04-23,5,twister,-4.9,Comida
+2026-04-23,5,Cena y desayuno,-8.5,Comida
+2026-04-25,5,Almurzo,-30.06,Comida
+2026-04-25,5,Pasaje,-6.0,Transporte
+2026-04-25,5,Pasaje en la noche,-16.0,Transporte
+2026-04-25,5,Vazu,-8.0,Ocio
+2026-04-25,5,Cena ,-10.0,Comida
+2026-04-25,5,Cena,-9.5,Comida
+2026-04-27,5,Transporte,-11.0,Transporte
+2026-04-27,5,bebida,-4.5,Comida
+2026-04-27,5,Futbol,-8.0,Ocio
+2026-04-27,5,Pasaje,5.0,Otros
+2026-04-27,5,Pasaje,30.0,Inversión
+2026-04-27,5,Restaba pollo,-2.0,Vivienda
+2026-04-27,5,Cuates,-1.5,Comida
+2026-04-27,5,Pasaje ,-6.5,Transporte
+2026-04-27,5,queque,-2.0,Comida
+2026-04-28,5,Cena y desayuno,-3.0,Comida
+2026-04-30,6,Almurzo,-17.6,Comida
+2026-04-30,6,Cena,-14.0,Comida
+2026-04-30,6,Almuerzo,-11.0,Comida
+2026-05-02,6,Transporte,-15.0,Transporte
+2026-05-02,6,Mantenimiento,-20.0,Otros
+2026-05-02,6,Desayuno,-4.7,Comida
+2026-05-02,6,Almuerzo,-19.0,Comida
+2026-05-02,6,Ocio,-40.5,Comida
+2026-05-02,6,Cena,-14.0,Comida
+2026-05-02,6,Desayuno,-5.5,Comida
+2026-05-04,6,Transporte,-11.0,Transporte
+2026-05-04,6,Futbol ,-9.8,Ocio
+2026-05-04,6,Cena,-32.0,Comida
+2026-05-04,6,Moto,-4.0,Transporte
+2026-05-04,6,Semana,40.0,Regalo
+2026-05-04,6,Cena del sabado,-4.0,Comida
+2026-05-04,6,Entel,-39.95,Vivienda
+2026-05-04,6,Vuelta a Lima,-6.5,Transporte
+2026-05-06,7,Almuerzo,-11.0,Comida
+2026-05-06,7,Semana,-17.8,Vivienda
+2026-05-07,7,cena,-16.0,Comida
+2026-05-09,7,Cena-08/05,-15.0,Comida
+2026-05-09,7,Cena-hoy,-14.0,Comida
+2026-05-10,7,Pasaje,30.0,Regalo
+2026-05-10,7,Compra del dia,-7.5,Comida
+2026-05-12,7,Cena,-0.5,Comida
+2026-05-12,7,Semana,-14.38,Vivienda
+2026-05-13,8,Cena,-14.0,Comida
+2026-05-13,8,Almuerzo,-18.5,Comida
+2026-05-15,8,Cena,-25.5,Comida
+2026-05-15,8,Regalo de mi tia,8.0,Regalo
+2026-05-19,8,Cena del sabado,-14.5,Comida
+2026-05-19,8,Pasaje a Huaral,-11.5,Transporte
+2026-05-19,8,Regreso a lima,-10.0,Transporte
+2026-05-19,8,Prestamo a mi viejo,-2.0,Vivienda
+2026-05-19,8,Pasaje,30.0,Regalo
+2026-05-19,8,Futbol,-8.3,Ocio
+2026-05-21,9,Almuerzo y cena del martes,-25.0,Comida
+2026-05-21,9,Cena,-14.5,Comida
+2026-05-23,9,Cena del jueves,-5.8,Comida
+2026-05-23,9,Cena del viernes,-13.0,Comida
+2026-05-23,9,Semana,-16.3,Comida
+2026-05-25,9,Laptop,-90.0,Vivienda
+2026-05-25,9,Paasaje de mama,-30.0,Vivienda
+2026-05-25,9,Pasaje de mama,60.0,Regalo
+2026-05-25,9,Propina de papa,25.0,Regalo
+2026-05-27,10,Cuates,-1.5,Comida
+2026-05-28,10,cena del miercoles,-14.0,Comida
+2026-05-28,10,Semana,-6.84,Comida
+2026-05-29,10,limon y PH,-2.7,Vivienda
+2026-05-30,10,Cena y tranbsporte,-34.25,Comida
+2026-06-02,10,Pasaje del sabado,-8.5,Transporte
+2026-06-02,10,laptop,-30.0,Vivienda
+2026-06-02,10,lady,-4.8,Comida
+2026-06-02,10,Cena del sabado,-3.0,Comida
+2026-06-02,10,Domingo,-37.5,Comida
+2026-06-02,10,Lunes,-25.0,Comida
+2026-06-02,10,Pasaje,30.0,Sueldo
+2026-06-02,10,Semana,-18.67,Vivienda
+2026-06-02,10,Domingo,-5.5,Comida
